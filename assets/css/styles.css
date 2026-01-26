@@ -1,0 +1,78 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* --- Halaman Bio --- */
+.bio-card {
+    background-color: white;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    animation: slideInUp 1s ease;
+}
+
+.bio-header {
+    text-align: center;
+}
+
+.bio-header img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.bio-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.bio-header h3 {
+    font-size: 18px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.bio-content {
+    font-size: 16px;
+    color: #555;
+    text-align: left;
+}
+
+/* --- Social Media Section --- */
+.bio-social {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.social-icon {
+    display: inline-block;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+.social-icon img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.social-icon:hover {
+    transform: scale(1.2);
+}
