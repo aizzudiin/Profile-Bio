@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,17 +8,40 @@
     <link rel="stylesheet" href="../assets/css/styles.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
-    
 </head>
+
 <body>
-    <div class="bio-card">       
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="margin: 0 30px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html"><img style="width: 50px;"
+                    src="https://dumbways.id/assets/images/brandred.png" alt=""></a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav nav-custom me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html"><b>Home</b></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">My Project</a>
+                    </li>
+                </ul>
+                <button class="btn-nav" type="submit" onclick="window.location.href='form-contact.html'">Contact
+                    Me</button>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
         <div class="bio-content">
             <h1>Hi, This is me</h1>
-            <p align="justify">Informatics student at Gunadarma University, excited about becoming a Cloud Engineer and Backend Developer. Passionate about cloud computing and backend development, I am dedicated to learning and professional growth in these fields. Eager to explore innovative solutions and best practices in the industry.</p>
-            
+            <p>Informatics student at Gunadarma University, excited about becoming a Cloud Engineer and
+                Backend Developer. Passionate about cloud computing and backend development, I am dedicated to learning
+                and professional growth in these fields. Eager to explore innovative solutions and best practices in the
+                industry.</p>
+
             <div class="bio-actions">
-                <a href="#" target="_blank" class="btn-primary">contact</a>
+                <a href="form-contact.html" target="_blank" class="btn-primary">contact</a>
 
                 <a href="#" target="_blank" class="btn-link">download CV <i class="fas fa-download"></i></a>
             </div>
@@ -33,12 +57,17 @@
                     <i class="fab fa-instagram"></i>
                 </a>
             </div>
-            <div class="profile-card">
-                <img src="../assets/images/profile1.png" alt="Abdullaah">
-                <h1>Muhammad Abdullaah Izzuddiin</h1>
-                <span>Fullstack Developer</span>
+        </div>
+        <div class="profile-card-container">
+            <div class="card profile-card" style="width: 20rem;">
+                <img src="../assets/images/profile1.png" class="card-img-top" alt="Abdullaah">
+                <div class="card-body">
+                    <h1>Muhammad Abdullaah Izzuddiin</h1>
+                    <span>Fullstack Developer</span>
+                </div>
             </div>
         </div>
     </div>
 </body>
+
 </html>

@@ -6,12 +6,11 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #eef1f5;
+    background: #828282;
     color: #333;
 }
 
-.bio-card {
-    justify-content: center;
+.container {
     background-color: white;
     border-radius: 10px;
     max-width: 1080px;
@@ -22,12 +21,32 @@ body {
     animation: slideInUp 1s ease;
     
 }
+
+.nav-custom .nav-link {
+    font-size: 20px;       
+    font-weight: 500;
+    margin: 10px 20px;    
+    color: #000;
+}
+
+.nav-custom .nav-link:hover {
+    color: #0a0f1c;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.nav-custom .nav-link.active {
+    font-weight: 600;
+}
+
 /* TEXT CONTENT */
 .bio-content {
+    display: flex;
+    flex-direction: column;
     font-size: 16px;
     color: #555;
-    text-align: left;
-    margin: 100px 20px 20px 20px;
+    text-align: justify;
+    margin: 100px 100px 20px 100px;
 }
 
 .social-icon i {
@@ -49,7 +68,7 @@ body {
 
 .bio-content p {
     max-width: 500px;
-    margin: 0 auto 30px;
+    /* margin: 0 auto ; */
     color: #555;
     line-height: 1.8;
 }
@@ -61,6 +80,15 @@ body {
     gap: 12px; 
     margin-bottom: 35px;
 }
+.btn-nav {
+    background: #0a0f1c;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    border: none;
+}
 
 .btn-primary {
     background: #0a0f1c;
@@ -71,7 +99,7 @@ body {
     font-weight: 500;
 }
 
-.btn-primary:hover {
+.btn-primary:hover, .btn-nav:hover {
     background: #606060;
     transition: background 0.3s ease;
     scale: 1.05;
@@ -83,7 +111,7 @@ body {
     font-weight: 400;
 }
 .btn-link:hover {
-    color: #606060;
+    color: #4f4f4f;
     transition: color 0.3s ease;
     scale: 1.05;
 }
@@ -91,7 +119,7 @@ body {
 /* SOCIAL ICONS */
 .bio-social {
     display: flex;
-    justify-content: center;
+    /* justify-content: center; */
     gap: 18px;
     margin-bottom: 50px;
 }
@@ -115,12 +143,10 @@ body {
 }
 
 /* PROFILE CARD */
-.profile-card {
-    width: 290px;
-    margin: 0 auto;
+ .profile-card {
+    display: flex;
     text-align: center;
     background: #fff;
-    border-radius: 12px;
     box-shadow: 0 10px 20px rgba(0,0,0,0.15);
     overflow: hidden;
 }
@@ -142,3 +168,36 @@ body {
     color: #636363;
     margin-bottom: 20px;
 }
+
+.contact-section {
+    padding: 30px 20px;
+}
+
+.contact-title {
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.contact-form {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-control,
+.form-select {
+    padding: 12px;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    border: none;
+}
+
+.btn-submit {
+    background: #0a0f1c;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: 500;
+}
+
