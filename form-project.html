@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Project</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/my-project.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="margin: 0 30px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img style="width: 50px;" src="https://dumbways.id/assets/images/brandred.png" alt="">
+            </a>
+            <ul class="navbar-nav nav-custom me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="form-project.html"><b>My Project</b></a>
+                </li>
+            </ul>
+            <button class="btn-nav" onclick="window.location.href='form-contact.html'">
+                Contact Me
+            </button>
+        </div>
+    </nav>
+
+    <section class="project-form-wrapper">
+        <h1 class="text-center mb-4"><b>ADD MY PROJECT</b></h1>
+
+        <form class="project-form" onsubmit="addProject(event)">
+            <div class="mb-3">
+                <label class="form-label"><b>Project Name</b></label>
+                <input type="text" class="form-control" id="projectName">
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label"><b>Start Date</b></label>
+                    <input type="date" class="form-control" id="startDate">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label"><b>End Date</b></label>
+                    <input type="date" class="form-control" id="endDate">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label"><b>Description</b></label>
+                <textarea class="form-control" rows="5" id="description"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label"><b>Technologies</b></label>
+                <div class="tech-checkbox">
+                    <div>
+                        <input type="checkbox" value="Node Js"> Node Js
+                    </div>
+                    <div>
+                        <input type="checkbox" value="React Js"> React Js
+                    </div>
+                    <div>
+                        <input type="checkbox" value="Next Js"> Next Js
+                    </div>
+                    <div>
+                        <input type="checkbox" value="TypeScript"> TypeScript
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label"><b>Upload Image</b></label>
+                <input type="file" class="form-control" id="image">
+            </div>
+
+            <div class="text-end">
+                <button type="submit" class="btn-submit">submit</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="project-list-wrapper">
+        <h1 class="text-center mb-5"><b>MY PROJECT</b></h1>
+
+        <div class="project-card-container" id="projectContainer">
+            <div class="project-card">
+                <img src="../assets/images/sample-project.jpg" alt="project">
+                <div class="project-card-body">
+                    <h3>Dumbways Mobile App - 2021</h3>
+                    <span class="project-duration">duration : 3 month</span>
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis est autem dolores, doloremque
+                        corporis neque, velit assumenda vero voluptatibus earum unde nulla blanditiis itaque cumque
+                        laborum officiis, ea ad distinctio!
+                    </p>
+
+                    <div class="project-actions">
+                        <button class="btn-edit">edit</button>
+                        <button class="btn-delete">delete</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+<script src="../assets/script/my-project.js"></script>
+</html>
