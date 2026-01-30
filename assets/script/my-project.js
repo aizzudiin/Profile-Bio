@@ -1,4 +1,17 @@
-let projects = []
+// let projects = []
+let projects = JSON.parse(localStorage.getItem("projects")) || []
+
+// let projectId = localStorage.getItem("projectId")
+//     ? parseInt(localStorage.getItem("projectId"))
+//     : 1
+
+let projectId = 1
+
+if (projects.length > 0) {
+    let lastProject = projects[projects.length - 1]
+    projectId = lastProject.id + 1
+}
+
 
 function addProject(event) {
     event.preventDefault()
@@ -7,37 +20,49 @@ function addProject(event) {
     let startDate = document.getElementById("startDate").value
     let endDate = document.getElementById("endDate").value
     let description = document.getElementById("description").value
-    let image = document.getElementById("image").files[0]
+    let imageFile = document.getElementById("image").files[0]
 
-    let technologies = document.querySelectorAll(".tech-checkbox input:checked")
+    let techInputs = document.querySelectorAll(".tech-checkbox input:checked")
     let techList = []
 
-    for (let i = 0; i < technologies.length; i++) {
-        techList.push(technologies[i].value)
+    for (let i = 0; i < techInputs.length; i++) {
+        techList.push(techInputs[i].value)
     }
 
-    let project = {
-        name,
-        startDate,
-        endDate,
-        description,
-        technologies: techList,
-        image: URL.createObjectURL(image)
+    let reader = new FileReader()
+
+    reader.onload = function () {
+        let project = {
+            id: projectId,
+            name,
+            startDate,
+            endDate,
+            description,
+            technologies: techList,
+            image: reader.result
+        }
+
+        projects.push(project)
+        projectId++
+
+        localStorage.setItem("projects", JSON.stringify(projects))
+        // localStorage.setItem("projectId", projectId)
+
+        outputProject()
+        event.target.reset()
     }
 
-    projects.push(project)
-    outputProject()
+    reader.readAsDataURL(imageFile)
 }
 
 function getDuration(start, end) {
     let startDate = new Date(start)
     let endDate = new Date(end)
-
-    let distance = endDate - startDate
-    let month = Math.floor(distance / (1000 * 60 * 60 * 24 * 30))
-
+    let diff = endDate - startDate
+    let month = Math.floor(diff / (1000 * 60 * 60 * 24 * 30))
     return month + " month"
 }
+
 
 function outputProject() {
     let container = document.getElementById("projectContainer")
@@ -57,7 +82,10 @@ function outputProject() {
                 <small>${projects[i].technologies.join(", ")}</small>
 
                 <div class="project-actions">
-                    <button class="btn-edit">edit</button>
+                    <button class="btn-edit">edit</button>                  
+                    <button class="btn-detail" onclick="goToDetail(${projects[i].id})">
+                        detail
+                    </button>
                     <button class="btn-delete" onclick="deleteProject(${i})">
                         delete
                     </button>
@@ -67,3 +95,15 @@ function outputProject() {
         `
     }
 }
+function goToDetail(id) {
+    window.location.href = `detail-project.html?id=${id}`
+}
+
+function deleteProject(index) {
+    projects.splice(index, 1)
+
+    localStorage.setItem("projects", JSON.stringify(projects))
+
+    outputProject()
+}
+outputProject()

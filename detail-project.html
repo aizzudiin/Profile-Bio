@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Project Detail</title>
+
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <link rel="stylesheet" href="../assets/css/my-project.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary" style="margin: 0 30px;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img style="width: 50px;" src="https://dumbways.id/assets/images/brandred.png" alt="">
+            </a>
+            <ul class="navbar-nav nav-custom me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="form-project.html"><b>My Project</b></a>
+                </li>
+            </ul>
+            <button class="btn-nav" onclick="window.location.href='form-contact.html'">
+                Contact Me
+            </button>
+        </div>
+    </nav>
+    <section class="detail-wrapper">
+        <h1 id="projectTitle"></h1>
+        <div class="detail-content">
+            <img id="projectImage">
+
+            <div class="detail-info">
+                <h3>Duration</h3>
+                <p id="projectDate"></p>
+                <p id="projectDuration"></p>
+
+                <h3>Technologies</h3>
+                <ul id="projectTech"></ul>
+            </div>
+        </div>
+
+        <div class="detail-desc">
+            <p id="projectDesc"></p>
+        </div>
+
+    </section>
+
+    <script src="../assets/script/detail-project.js"></script>
+</body>
+</html>

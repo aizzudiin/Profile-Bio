@@ -68,7 +68,7 @@
 }
 
 .btn-edit,
-.btn-delete {
+.btn-delete, .btn-detail {
     flex: 1;
     border: none;
     padding: 6px;
@@ -76,7 +76,7 @@
     font-weight: 500;
 }
 
-.btn-edit {
+.btn-edit, .btn-detail {
     background: #0a0f1c;
     color: white;
 }
@@ -84,3 +84,42 @@
 .btn-delete {
     background: #dee2e6;
 }
+
+/* Detail Project */
+.detail-wrapper {
+    background: #e9ecef;
+    padding: 30px;
+    /* border-radius: 10px; */
+}
+
+.detail-wrapper h1 {
+    text-align: center;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.detail-content {
+    display: flex;
+    gap: 30px;
+}
+
+.detail-content img {
+    width: 60%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.detail-info {
+    width: 40%;
+}
+
+.detail-info h3 {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.detail-desc {
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
