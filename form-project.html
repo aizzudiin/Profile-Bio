@@ -87,7 +87,15 @@
 
     <section class="project-list-wrapper">
         <h1 class="text-center mb-5"><b>MY PROJECT</b></h1>
-
+        <div class="filter-wrapper mb-4 text-center">
+            <select id="filterTech" onchange="filterProjects()">
+                <option value="all">All Technologies</option>
+                <option value="Node Js">Node Js</option>
+                <option value="React Js">React Js</option>
+                <option value="Next Js">Next Js</option>
+                <option value="TypeScript">TypeScript</option>
+            </select>
+        </div>
         <div class="project-card-container" id="projectContainer">
             <div class="project-card">
                 <img src="../assets/images/sample-project.jpg" alt="project">

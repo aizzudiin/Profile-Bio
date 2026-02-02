@@ -88,8 +88,7 @@
 /* Detail Project */
 .detail-wrapper {
     background: #e9ecef;
-    padding: 30px;
-    /* border-radius: 10px; */
+    padding: 40px 30px;
 }
 
 .detail-wrapper h1 {
@@ -101,25 +100,75 @@
 .detail-content {
     display: flex;
     gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
 .detail-content img {
-    width: 60%;
-    border-radius: 10px;
+    width: 55%;
+    max-height: 320px;
     object-fit: cover;
+    border-radius: 10px;
 }
 
 .detail-info {
-    width: 40%;
+    width: 45%;
 }
 
 .detail-info h3 {
     font-size: 18px;
+    font-weight: 600;
     margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.detail-info p,
+.detail-info li {
+    font-size: 14px;
+    color: #555;
 }
 
 .detail-desc {
-    margin-top: 30px;
-    line-height: 1.8;
+    max-width: 1100px;
+    margin: 30px auto 0;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
+
+.detail-desc h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.detail-desc p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.project-filter {
+    max-width: 1100px;
+    margin: 0 auto 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.project-filter input,
+.project-filter select {
+    flex: 1;
+}
+
+.filter-wrapper select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
 

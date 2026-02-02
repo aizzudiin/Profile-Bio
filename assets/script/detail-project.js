@@ -1,33 +1,33 @@
-let params = new URLSearchParams(window.location.search)
-let id = parseInt(params.get("id"))
+const params = new URLSearchParams(window.location.search)
+const projectId = parseInt(params.get("id"))
 
-let projects = JSON.parse(localStorage.getItem("projects")) || []
+const projects = JSON.parse(localStorage.getItem("projects")) || []
+const project = projects.find(p => p.id === projectId)
 
-let project = projects.find(item => item.id === id)
+if (!project) {
+  document.body.innerHTML = "<h2>Project not found</h2>"
+} else {
+  document.getElementById("projectTitle").innerText = project.title
+  document.getElementById("projectImage").src = project.image
+  document.getElementById("projectDesc").innerText = project.description
 
-document.getElementById("projectTitle").innerText = project.name
-document.getElementById("projectImage").src = project.image
-
-document.getElementById("projectDate").innerText =
+  document.getElementById("projectDate").innerText =
     `${project.startDate} - ${project.endDate}`
 
-let startDate = new Date(project.startDate)
-let endDate = new Date(project.endDate)
-let diff = endDate - startDate
-let month = Math.floor(diff / (1000 * 60 * 60 * 24 * 30))
+  document.getElementById("projectDuration").innerText =
+    calculateDuration(project.startDate, project.endDate)
 
-document.getElementById("projectDuration").innerText =
-    month + " month"
+  document.getElementById("projectTech").innerHTML = project.technologies
+    .map(tech => `<li>${tech}</li>`)
+    .join("")
+}
 
-let techList = document.getElementById("projectTech")
-techList.innerHTML = ""
+function calculateDuration(start, end) {
+  const startDate = new Date(start)
+  const endDate = new Date(end)
 
-project.technologies.forEach(tech => {
-    let li = document.createElement("li")
-    li.innerText = tech
-    techList.appendChild(li)
-})
+  const diffTime = endDate - startDate
+  const diffMonth = Math.ceil(diffTime / (1000 * 60 * 60 * 24 * 30))
 
-document.getElementById("projectDesc").innerText = project.description
-
-
+  return `${diffMonth} Month(s)`
+}
