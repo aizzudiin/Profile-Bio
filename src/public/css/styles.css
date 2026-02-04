@@ -1,0 +1,15 @@
+body {
+  font-family: Poppins, sans-serif;
+  background: #f4f4f4;
+}
+
+nav {
+  background: #0a0f1c;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
